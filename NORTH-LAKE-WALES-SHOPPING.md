@@ -1,0 +1,1 @@
+###, ###, ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### #IN NORTH LAKE WALES NEAR U.S. 27 AND SR-17 THERE IS A SHOPPING DISTRICT OF THE NAMES YOU ARE USED TO?
