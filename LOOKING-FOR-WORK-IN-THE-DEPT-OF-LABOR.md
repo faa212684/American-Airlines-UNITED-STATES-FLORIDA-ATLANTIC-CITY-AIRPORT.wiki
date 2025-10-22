@@ -1,2 +1,2 @@
 ###, ###, ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### #
-DAPIP SCHOOLS INSTRUCT THIS AND ALSO BUSINESS DEGREES FROM THE STATE COLLEGE?
+DAPIP SCHOOLS INSTRUCT THIS AND ALSO BUSINESS DEGREES FROM COLLEGE?
